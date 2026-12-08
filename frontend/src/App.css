@@ -1,0 +1,48 @@
+/* =========================================
+   BIONODE APP - DARK BIOTECH SYSTEM
+========================================= */
+
+.App {
+  min-height: 100vh;
+  background-color: #07130F;
+  color: #F1F7F4;
+}
+
+/* Status Badges */
+.status-badge.status-pending,
+.status-badge.status-planning {
+  background: rgba(245, 185, 66, 0.12);
+  color: #F5B942;
+  border: 1px solid rgba(245, 185, 66, 0.28);
+}
+
+.status-badge.status-verified,
+.status-badge.status-enroll,
+.status-badge.status-enrolling,
+.status-badge.status-active,
+.status-badge.status-mild {
+  background: rgba(50, 213, 131, 0.12);
+  color: #32D583;
+  border: 1px solid rgba(50, 213, 131, 0.28);
+}
+
+.status-badge.status-flagged,
+.status-badge.status-severe,
+.status-badge.status-declined,
+.status-badge.status-suspended {
+  background: rgba(240, 93, 94, 0.12);
+  color: #F05D5E;
+  border: 1px solid rgba(240, 93, 94, 0.28);
+}
+
+.status-badge.status-moderate {
+  background: rgba(245, 185, 66, 0.12);
+  color: #F5B942;
+  border: 1px solid rgba(245, 185, 66, 0.28);
+}
+
+.status-badge.status-withdrawn {
+  background: rgba(154, 175, 166, 0.1);
+  color: #9AAFA6;
+  border: 1px solid rgba(154, 175, 166, 0.2);
+}
